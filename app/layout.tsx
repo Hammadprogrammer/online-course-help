@@ -56,14 +56,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  // TEMPORARY no-index: site is live for client review only. Set index/follow back to true after approval.
   robots: {
-    index: false,
-    follow: false,
-    nocache: true,
+    index: true,
+    follow: true,
     googleBot: {
-      index: false,
-      follow: false,
+      index: true,
+      follow: true,
     },
   }
 };

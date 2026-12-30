@@ -3,16 +3,16 @@
 :root {
   --background: #ffffff;
   --foreground: #292929;
-  --brand-primary: #173A8C;
-  --brand-primary-dark: #0B1F4D;
-  --brand-primary-deep: #071536;
-  --brand-heading: #0A1838;
-  --brand-accent: #E3ECFF;
-  --brand-accent-hover: #C9D8F8;
-  --brand-accent-strong: #6C8FE0;
-  --brand-gradient: linear-gradient(135deg, #071536 0%, #0B1F4D 35%, #173A8C 75%, #2553B8 100%);
-  --brand-gradient-btn: linear-gradient(135deg, #0B1F4D 0%, #173A8C 50%, #2553B8 100%);
-  --brand-gradient-soft: linear-gradient(180deg, #FFFFFF 0%, #EEF3FC 100%);
+  --brand-primary: #0E8A5F;
+  --brand-primary-dark: #0B5D43;
+  --brand-primary-deep: #062F24;
+  --brand-heading: #0F2A22;
+  --brand-accent: #DDF7EA;
+  --brand-accent-hover: #BDEFD7;
+  --brand-accent-strong: #2FCB8A;
+  --brand-gradient: linear-gradient(135deg, #04271D 0%, #073E2E 40%, #0B5D43 75%, #0E7A55 100%);
+  --brand-gradient-btn: linear-gradient(135deg, #0B5D43 0%, #0E8A5F 50%, #14B87A 100%);
+  --brand-gradient-soft: linear-gradient(180deg, #FFFFFF 0%, #EEFBF4 100%);
   --brand-light: #F8F8F8;
   --brand-text: #292929;
 }

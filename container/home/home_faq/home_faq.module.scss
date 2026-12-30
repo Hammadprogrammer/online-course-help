@@ -22,7 +22,7 @@
   transition: box-shadow 0.3s;
 
   &.open {
-    box-shadow: 0 3px 0 0 #071536;
+    box-shadow: 0 3px 0 0 #062F24;
     .header { background: var(--brand-gradient-btn); color: #fff; }
     .qIcon, .toggle { color: #fff; }
     .body { max-height: 400px; }
@@ -37,7 +37,7 @@
   padding: 16px 20px;
   border: none;
   background: #fff;
-  color: #0A1838;
+  color: #0F2A22;
   font-family: inherit;
   font-size: 16px;
   font-weight: 600;
@@ -49,7 +49,7 @@
 }
 
 .qIcon, .toggle {
-  color: #173A8C;
+  color: #0E8A5F;
   flex-shrink: 0;
 }
 
@@ -68,8 +68,8 @@
 }
 
 // ---- Animations & hover ----
-.item { transition: box-shadow 0.3s, border-color 0.3s, transform 0.3s; &:hover { border-color: #173A8C; transform: translateX(4px); } }
-.header:hover { color: #173A8C; }
+.item { transition: box-shadow 0.3s, border-color 0.3s, transform 0.3s; &:hover { border-color: #0E8A5F; transform: translateX(4px); } }
+.header:hover { color: #0E8A5F; }
 .item.open .header:hover { color: #fff; }
 .toggle { transition: transform 0.35s; }
 .item.open .toggle { transform: rotate(180deg); }

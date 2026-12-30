@@ -14,6 +14,17 @@
     opacity: 0.08;
     pointer-events: none;
   }
+
+  // Diagonal green ribbons in the corners, as in the brand design
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(45deg, rgba(20, 184, 122, 0.6) 0 16%, transparent 16% 22%, rgba(20, 184, 122, 0.25) 22% 32%, transparent 32%) left bottom / 260px 260px no-repeat,
+      linear-gradient(315deg, rgba(20, 184, 122, 0.6) 0 16%, transparent 16% 22%, rgba(20, 184, 122, 0.25) 22% 32%, transparent 32%) right bottom / 260px 260px no-repeat;
+    pointer-events: none;
+  }
 }
 
 .inner {
@@ -45,6 +56,10 @@
   margin: 0 0 18px;
   @media (max-width: 768px) { font-size: 30px; }
   @media (max-width: 480px) { font-size: 26px; }
+}
+
+.highlight {
+  color: #5EEAB0;
 }
 
 .subText {
@@ -89,8 +104,8 @@
       width: 20px;
       height: 20px;
       border-radius: 50%;
-      background: #E3ECFF;
-      color: #0B1F4D;
+      background: #DDF7EA;
+      color: #0B5D43;
       font-size: 11px;
       font-weight: 700;
     }
@@ -104,7 +119,7 @@
   padding: 18px;
   margin: 0 auto 34px;
   @media (max-width: 768px) {
-    background: rgba(11, 31, 77, 0.55);
+    background: rgba(11, 93, 67, 0.55);
     border-color: transparent;
     border-radius: 6px;
     padding: 24px 16px;
@@ -128,12 +143,12 @@
   background: #fff;
   border-radius: 10px;
   padding: 10px 18px;
-  box-shadow: 0 3px 0 0 #071536;
+  box-shadow: 0 3px 0 0 #062F24;
   text-align: left;
 
   strong {
     display: block;
-    color: #0A1838;
+    color: #0F2A22;
     font-size: 18px;
     font-weight: 700;
     line-height: 1.2;
@@ -177,13 +192,13 @@
 .formBox {
   animation: fadeUp 0.7s 0.4s ease both;
   transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
-  &:hover { background: rgba(255, 255, 255, 0.15); border-color: #E3ECFF; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
+  &:hover { background: rgba(255, 255, 255, 0.15); border-color: #DDF7EA; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
 }
 .badges { animation: fadeUp 0.7s 0.5s ease both; }
 .badge {
   transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
-  &:hover { transform: translateY(-6px); box-shadow: 0 8px 0 0 #071536; background: #F4F7FD; }
-  &:hover .badgeIcon { transform: rotate(-12deg) scale(1.1); background: #0B1F4D; }
+  &:hover { transform: translateY(-6px); box-shadow: 0 8px 0 0 #062F24; background: #F3FBF7; }
+  &:hover .badgeIcon { transform: rotate(-12deg) scale(1.1); background: #0B5D43; }
 }
 .badgeIcon { transition: transform 0.3s, background 0.3s; }
 .bullets li { transition: color 0.3s, transform 0.3s; &:hover { color: #fff; transform: translateX(3px); } }

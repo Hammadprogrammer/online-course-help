@@ -49,7 +49,7 @@ const Navbar = ({ services, subjects }: NavbarProps) => {
           <div className="flex justify-between items-center h-[80px]">
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center">
-              <Link href="/" prefetch={false} aria-label="Class Taker Service - Home">
+              <Link href="/" prefetch={false} aria-label="Online Course Helper - Home">
                 <Logo />
               </Link>
             </div>
@@ -96,7 +96,7 @@ const Navbar = ({ services, subjects }: NavbarProps) => {
             </div>
 
             <div className="hidden lg:flex items-center">
-              <Link href="/contact/" prefetch={false} className="flex items-center border-2 border-[#173A8C] bg-[image:var(--brand-gradient-btn)] text-white px-7 py-2.5 rounded-[2px] font-semibold text-[15px] shadow-[3px_-3px_0_0_#0B1F4D] hover:brightness-125 transition">
+              <Link href="/contact/" prefetch={false} className="flex items-center border-2 border-[#0E8A5F] bg-[image:var(--brand-gradient-btn)] text-white px-7 py-2.5 rounded-[2px] font-semibold text-[15px] shadow-[3px_-3px_0_0_#0B5D43] hover:brightness-125 transition">
                 Order Now
               </Link>
             </div>

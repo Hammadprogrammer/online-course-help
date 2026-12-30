@@ -39,8 +39,8 @@
   font-size: 15px;
   text-decoration: none;
   transition: color 0.3s;
-  svg { color: #173A8C; }
-  &:hover { color: #173A8C; }
+  svg { color: #0E8A5F; }
+  &:hover { color: #0E8A5F; }
 }
 
 .linkList {
@@ -59,9 +59,9 @@
     font-size: 14px;
     text-decoration: none;
     transition: color 0.3s, padding 0.3s;
-    svg { color: #173A8C; font-size: 20px; }
-    &:hover, &.active { color: #173A8C; padding-left: 26px; }
-    &.active { font-weight: 600; background: #EEF3FC; }
+    svg { color: #0E8A5F; font-size: 20px; }
+    &:hover, &.active { color: #0E8A5F; padding-left: 26px; }
+    &.active { font-weight: 600; background: #EEFBF4; }
   }
 }
 
@@ -75,7 +75,7 @@
   bottom: 0;
   height: 3px;
   width: 0;
-  background: #E3ECFF;
+  background: #DDF7EA;
   transition: width 0.4s;
 }
 .sideBox:hover .sideTitle::after { width: 100%; }

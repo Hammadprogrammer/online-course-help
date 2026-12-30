@@ -16,10 +16,10 @@ const navSubjects = subjects.map((s) => ({ name: s.navName, url: `/${s.slug}/` }
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Class Taker Service",
-  alternateName: "Class Taker Service",
-  url: "https://www.classtakerservice.com/",
-  logo: "https://www.classtakerservice.com/cts.png",
+  name: "Online Course Helper",
+  alternateName: "Online Course Helper",
+  url: "https://www.onlinecoursehelper.com/",
+  logo: "https://www.onlinecoursehelper.com/logo-mark.svg",
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+12029886586",
@@ -28,8 +28,8 @@ const organizationSchema = {
     availableLanguage: "en",
   },
   sameAs: [
-    "https://www.facebook.com/classtakerservice",
-    "https://www.instagram.com/classtakerservice/",
+    "https://www.facebook.com/onlinecoursehelper",
+    "https://www.instagram.com/onlinecoursehelper/",
   ],
 };
 
@@ -41,13 +41,13 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.classtakerservice.com'),
-  title: "Class Taker Service",
-  description: "Get expert assistance for your online courses, classes, and exams with Class Taker Service.",
+  metadataBase: new URL('https://www.onlinecoursehelper.com'),
+  title: "Online Course Helper",
+  description: "Get expert assistance for your online courses, classes, and exams with Online Course Helper.",
   icons: {
-    icon: "/cts.png",
-    shortcut: "/cts.png",
-    apple: "/cts.png",
+    icon: "/logo-mark.svg",
+    shortcut: "/logo-mark.svg",
+    apple: "/logo-mark.svg",
   },
   // Client ka Google Search Console verification code
   verification: {

@@ -13,7 +13,7 @@ import LeadForm from '@/share-component/lead_form/lead_form';
 import styles from './contact_page.module.scss';
 
 const contactInfo = [
-  { icon: <EmailOutlinedIcon />, label: 'Email', value: 'info@classtakerservice.com', href: 'mailto:info@classtakerservice.com' },
+  { icon: <EmailOutlinedIcon />, label: 'Email', value: 'info@onlinecoursehelper.com', href: 'mailto:info@onlinecoursehelper.com' },
   { icon: <PhoneInTalkOutlinedIcon />, label: 'Phone', value: '+1 212 347 6533', href: 'tel:+12123476533' },
   { icon: <LocationOnOutlinedIcon />, label: 'Location', value: '55 Main Street, 2nd Block, New York' },
   { icon: <AccessTimeIcon />, label: 'Availability', value: '24/7 Support' },
@@ -78,7 +78,7 @@ const ContactPage = () => (
             ))}
           </ul>
 
-          <h3 className={styles.infoTitle}>Why Choose Class Taker Service?</h3>
+          <h3 className={styles.infoTitle}>Why Choose Online Course Helper?</h3>
           <ul className={styles.checkList}>
             {whyChoose.map((w) => <li key={w}><CheckIcon /> {w}</li>)}
           </ul>
@@ -91,7 +91,7 @@ const ContactPage = () => (
       <h2>Service Disclaimer</h2>
       <div className={styles.disclaimerBox}>
         <p>
-          <strong>Class Taker Service</strong> supports the learning process that online education should offer. We are not here to share or support cheating of any kind. Services are to be used for study help and tutoring purposes only. Our users are the ones who are meant to obey the policy of their institution and use our resources in an ethical (and legal) manner.
+          <strong>Online Course Helper</strong> supports the learning process that online education should offer. We are not here to share or support cheating of any kind. Services are to be used for study help and tutoring purposes only. Our users are the ones who are meant to obey the policy of their institution and use our resources in an ethical (and legal) manner.
         </p>
       </div>
       <small className={styles.disclaimerNote}><InfoOutlinedIcon /> Educational support services only</small>

@@ -29,7 +29,7 @@
   width: 92%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: #E3ECFF;
+  background: #DDF7EA;
 }
 
 .heroImage {
@@ -46,11 +46,11 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background: #E3ECFF;
-  border: 1px solid #0B1F4D;
+  background: #DDF7EA;
+  border: 1px solid #0B5D43;
   border-radius: 8px;
   padding: 8px 12px;
-  box-shadow: 0 3px 0 0 #071536;
+  box-shadow: 0 3px 0 0 #062F24;
   text-align: left;
 
   span {
@@ -65,7 +65,7 @@
     svg { font-size: 20px; }
   }
 
-  strong { display: block; font-size: 16px; color: #0A1838; line-height: 1.1; }
+  strong { display: block; font-size: 16px; color: #0F2A22; line-height: 1.1; }
   small { font-size: 11px; color: #292929; }
 }
 
@@ -79,7 +79,7 @@
     display: inline-block;
     width: 60px;
     height: 3px;
-    background: #0A1838;
+    background: #0F2A22;
     margin-bottom: 14px;
   }
 
@@ -87,7 +87,7 @@
     margin: 0 0 16px;
     font-size: 44px;
     font-weight: 700;
-    color: #0A1838;
+    color: #0F2A22;
     @media (max-width: 768px) { font-size: 32px; }
   }
 
@@ -117,7 +117,7 @@
     margin: 0 0 8px;
     font-size: 28px;
     font-weight: 600;
-    color: #0A1838;
+    color: #0F2A22;
   }
 }
 
@@ -139,7 +139,7 @@
   margin: 0 0 18px;
   font-size: 18px;
   font-weight: 600;
-  color: #0A1838;
+  color: #0F2A22;
 }
 
 .infoList {
@@ -151,9 +151,9 @@
   gap: 18px;
 
   li { display: flex; align-items: flex-start; gap: 14px; }
-  strong { display: block; font-size: 14px; color: #0A1838; }
+  strong { display: block; font-size: 14px; color: #0F2A22; }
   a, span { font-size: 14px; color: #292929; text-decoration: none; }
-  a:hover { color: #173A8C; }
+  a:hover { color: #0E8A5F; }
 }
 
 .infoIcon {
@@ -164,9 +164,9 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: #EEF3FC;
-  border: 1px solid #173A8C;
-  color: #173A8C !important;
+  background: #EEFBF4;
+  border: 1px solid #0E8A5F;
+  color: #0E8A5F !important;
   svg { font-size: 18px; }
 }
 
@@ -184,7 +184,7 @@
     gap: 8px;
     font-size: 14px;
     color: #292929;
-    svg { color: #173A8C; font-size: 18px; margin-top: 1px; }
+    svg { color: #0E8A5F; font-size: 18px; margin-top: 1px; }
   }
 }
 
@@ -196,7 +196,7 @@
     margin: 12px 0 22px;
     font-size: 22px;
     font-weight: 600;
-    color: #0A1838;
+    color: #0F2A22;
   }
 }
 
@@ -207,9 +207,9 @@
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: #E3ECFF;
-  border: 2px solid #173A8C;
-  color: #173A8C;
+  background: #DDF7EA;
+  border: 2px solid #0E8A5F;
+  color: #0E8A5F;
 }
 
 .disclaimerBox {
@@ -229,7 +229,7 @@
   gap: 6px;
   font-size: 13px;
   color: #524D4D;
-  svg { font-size: 16px; color: #173A8C; }
+  svg { font-size: 16px; color: #0E8A5F; }
 }
 
 // ---- Animations & hover ----
@@ -237,15 +237,15 @@
 .heroImageWrap { animation: fadeUp 0.7s ease both; }
 .circle { animation: pulseCircle 6s ease-in-out infinite; }
 @keyframes pulseCircle { 0%, 100% { transform: translateX(-50%) scale(1); } 50% { transform: translateX(-50%) scale(1.04); } }
-.badge { animation: floatY 4s ease-in-out infinite; transition: box-shadow 0.3s; &:hover { box-shadow: 0 6px 0 0 #071536; } }
+.badge { animation: floatY 4s ease-in-out infinite; transition: box-shadow 0.3s; &:hover { box-shadow: 0 6px 0 0 #062F24; } }
 .badgeBottom { animation-delay: 1.5s; }
 .formCard { transition: box-shadow 0.35s, transform 0.35s; &:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.12); } }
 .infoList li { transition: transform 0.3s; &:hover { transform: translateX(6px); } }
 .infoIcon { transition: background 0.3s, color 0.3s, transform 0.3s; }
-.infoList li:hover .infoIcon { background: #173A8C !important; color: #fff !important; transform: rotate(-10deg); }
-.checkList li { transition: transform 0.3s, color 0.3s; &:hover { transform: translateX(5px); color: #173A8C; } }
+.infoList li:hover .infoIcon { background: #0E8A5F !important; color: #fff !important; transform: rotate(-10deg); }
+.checkList li { transition: transform 0.3s, color 0.3s; &:hover { transform: translateX(5px); color: #0E8A5F; } }
 .disclaimerIcon { animation: floatY 3.5s ease-in-out infinite; }
-.disclaimerBox { transition: border-color 0.3s, box-shadow 0.3s; &:hover { border-color: #173A8C; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06); } }
+.disclaimerBox { transition: border-color 0.3s, box-shadow 0.3s; &:hover { border-color: #0E8A5F; box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06); } }
 
 @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 @keyframes floatY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }

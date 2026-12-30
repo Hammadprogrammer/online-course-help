@@ -43,7 +43,7 @@
     font-size: 16px;
     font-weight: 600;
     line-height: 1.4;
-    a { color: #0A1838; text-decoration: none; &:hover { color: #173A8C; } }
+    a { color: #0F2A22; text-decoration: none; &:hover { color: #0E8A5F; } }
   }
 
   p {
@@ -59,9 +59,9 @@
   align-self: flex-start;
   font-size: 13px;
   font-weight: 600;
-  color: #173A8C;
+  color: #0E8A5F;
   text-decoration: none;
-  &:hover { color: #0B1F4D; }
+  &:hover { color: #0B5D43; }
 }
 
 .postSection {
@@ -102,7 +102,7 @@
   font-size: 30px;
   font-weight: 700;
   line-height: 1.3;
-  color: #0A1838;
+  color: #0F2A22;
   @media (max-width: 768px) { font-size: 24px; }
 }
 
@@ -116,13 +116,13 @@
 .ctaBox {
   margin: 6px 0 30px;
   padding: 24px;
-  background: #F4F7FD;
-  border: 2px solid #6C8FE0;
+  background: #F3FBF7;
+  border: 2px solid #2FCB8A;
   border-radius: 10px;
   text-align: center;
-  box-shadow: 0 3px 0 0 #071536;
+  box-shadow: 0 3px 0 0 #062F24;
 
-  h3 { margin: 0 0 8px; font-size: 21px; font-weight: 700; color: #173A8C; }
+  h3 { margin: 0 0 8px; font-size: 21px; font-weight: 700; color: #0E8A5F; }
   p { margin: 0 0 16px; font-size: 14px; color: #292929; }
 }
 
@@ -139,10 +139,10 @@
   font-size: 15px;
   padding: 10px 32px;
   border-radius: 5px;
-  border: 2px solid #0B1F4D;
+  border: 2px solid #0B5D43;
   text-decoration: none;
   transition: background 0.3s;
-  &:hover { background: #C9D8F8; }
+  &:hover { background: #BDEFD7; }
 }
 
 .postBlock {
@@ -152,7 +152,7 @@
     margin: 0 0 12px;
     font-size: 24px;
     font-weight: 600;
-    color: #0A1838;
+    color: #0F2A22;
     @media (max-width: 768px) { font-size: 20px; }
   }
 
@@ -166,7 +166,7 @@
   ul {
     margin: 0;
     padding-left: 22px;
-    li { font-size: 15px; line-height: 1.8; color: #292929; &::marker { color: #173A8C; } }
+    li { font-size: 15px; line-height: 1.8; color: #292929; &::marker { color: #0E8A5F; } }
   }
 }
 
@@ -175,9 +175,9 @@
 .cardImage img { transition: transform 0.5s; }
 .card:hover .cardImage img { transform: scale(1.08); }
 .card { border-bottom: 3px solid transparent; }
-.card:hover { border-bottom-color: #173A8C; }
+.card:hover { border-bottom-color: #0E8A5F; }
 .readMore { transition: color 0.3s, letter-spacing 0.3s; &:hover { letter-spacing: 0.5px; } }
-.ctaBox { transition: transform 0.35s, box-shadow 0.35s, background 0.35s; &:hover { transform: translateY(-4px); background: #E3ECFB; box-shadow: 0 7px 0 0 #071536; } }
-.ctaBtn { transition: background 0.3s, color 0.3s, transform 0.2s; &:hover { background: #0B1F4D; color: #fff; transform: translateY(-2px); } }
+.ctaBox { transition: transform 0.35s, box-shadow 0.35s, background 0.35s; &:hover { transform: translateY(-4px); background: #DFF5EA; box-shadow: 0 7px 0 0 #062F24; } }
+.ctaBtn { transition: background 0.3s, color 0.3s, transform 0.2s; &:hover { background: #0B5D43; color: #fff; transform: translateY(-2px); } }
 .postBlock h2 { transition: color 0.3s; }
-.postBlock:hover h2 { color: #173A8C; }
+.postBlock:hover h2 { color: #0E8A5F; }

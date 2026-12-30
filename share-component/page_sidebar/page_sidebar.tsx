@@ -29,7 +29,7 @@ const formBox = (
   <div className={styles.sideBox}>
     <h3 className={styles.sideTitle}>Get In Touch</h3>
     <div className={styles.sideBody}>
-      <LeadForm variant="stacked" showMessage buttonText="Get Instant Quote" />
+      <LeadForm variant="stacked" showMessage tone="green" buttonText="Get Instant Quote" />
     </div>
   </div>
 );
@@ -39,7 +39,7 @@ const contactBox = (
     <h3 className={styles.sideTitle}>Contact Us</h3>
     <div className={styles.sideBody}>
       <a href="tel:+12123476533" className={styles.contactLink}><LocalPhoneIcon /> +1 212 347 6533</a>
-      <a href="mailto:info@classtakerservice.com" className={styles.contactLink}><EmailIcon /> info@classtakerservice.com</a>
+      <a href="mailto:info@onlinecoursehelper.com" className={styles.contactLink}><EmailIcon /> info@onlinecoursehelper.com</a>
     </div>
   </div>
 );

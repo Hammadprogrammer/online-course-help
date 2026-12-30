@@ -19,7 +19,7 @@
   border: 1px solid #E9E9E9;
   border-radius: 8px;
   padding: 22px 20px;
-  box-shadow: 0 4px 0 0 #173A8C, 0 6px 16px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 0 0 #0E8A5F, 0 6px 16px rgba(0, 0, 0, 0.06);
 }
 
 .text {
@@ -41,7 +41,7 @@
   margin: 0;
   font-size: 14px;
   font-weight: 600;
-  color: #173A8C;
+  color: #0E8A5F;
 }
 
 .location {
@@ -52,7 +52,7 @@
 // ---- Animations & hover ----
 .card {
   transition: transform 0.35s, box-shadow 0.35s, background 0.35s;
-  &:hover { transform: translateY(-6px); background: #173A8C; box-shadow: 0 6px 0 0 #6C8FE0, 0 16px 30px rgba(0, 0, 0, 0.1); }
+  &:hover { transform: translateY(-6px); background: #0E8A5F; box-shadow: 0 6px 0 0 #2FCB8A, 0 16px 30px rgba(0, 0, 0, 0.1); }
   &:hover .text, &:hover .location { color: #fff; }
   &:hover .name { color: #fff; }
   &:hover .stars svg { transform: scale(1.15); }

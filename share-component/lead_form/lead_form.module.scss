@@ -14,14 +14,14 @@
     color: #292929;
     outline: none;
     transition: border-color 0.3s;
-    &:focus { border-color: #6C8FE0; }
+    &:focus { border-color: #2FCB8A; }
   }
 
   textarea { resize: vertical; }
 
   button {
     background: #fff;
-    color: #0B1F4D;
+    color: #0B5D43;
     border: none;
     border-radius: 5px;
     padding: 12px 28px;
@@ -31,7 +31,7 @@
     cursor: pointer;
     white-space: nowrap;
     transition: background 0.3s, transform 0.2s;
-    &:hover { background: #E3ECFF; }
+    &:hover { background: #DDF7EA; }
     &:active { transform: scale(0.98); }
     &:disabled { background: #CECECE; cursor: not-allowed; }
   }
@@ -59,7 +59,7 @@
 .green button {
   background: var(--brand-gradient-btn);
   color: #fff;
-  &:hover { background: #0B1F4D; }
+  &:hover { background: #0B5D43; }
 }
 
 .success {
@@ -67,8 +67,8 @@
   margin: 0;
   padding: 10px;
   border-radius: 5px;
-  background: #EEF3FC;
-  color: #173A8C;
+  background: #EEFBF4;
+  color: #0E8A5F;
   font-size: 14px;
   font-weight: 600;
   text-align: center;
@@ -78,8 +78,8 @@
 .form {
   input, textarea {
     transition: border-color 0.3s, box-shadow 0.3s;
-    &:hover { border-color: #173A8C; }
-    &:focus { box-shadow: 0 0 0 3px rgba(23, 58, 140, 0.25); }
+    &:hover { border-color: #0E8A5F; }
+    &:focus { box-shadow: 0 0 0 3px rgba(14, 138, 95, 0.25); }
   }
   button {
     position: relative;

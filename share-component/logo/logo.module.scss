@@ -1,23 +1,56 @@
 .logo {
   display: inline-flex;
   align-items: center;
-  height: 58px;
+  gap: 10px;
   flex-shrink: 0;
+  line-height: 1;
 }
 
-.image {
-  display: block;
-  width: 220px;
-  height: 58px;
-  object-fit: contain;
-  object-position: left center;
+.mark {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 3px 6px rgba(11, 93, 67, 0.25));
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  white-space: nowrap;
+  color: #0F2A22;
+}
+
+.accent { color: #0E8A5F; }
+
+.tagline {
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  color: #524D4D;
+  white-space: nowrap;
+}
+
+.light {
+  .name { color: #fff; }
+  .accent { color: #5EEAB0; }
+  .tagline { color: rgba(255, 255, 255, 0.8); }
 }
 
 .sm {
-  height: 44px;
+  gap: 8px;
+  .mark { width: 36px; height: 36px; }
+  .name { font-size: 17px; }
+  .tagline { font-size: 9px; }
+}
 
-  .image {
-    width: 168px;
-    height: 44px;
-  }
+@media (max-width: 400px) {
+  .md .name { font-size: 18px; }
+  .md .mark { width: 38px; height: 38px; }
 }

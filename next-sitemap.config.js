@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: 'https://www.classtakerservice.com',
+  siteUrl: 'https://www.onlinecoursehelper.com',
   generateRobotsTxt: true,
   robotsTxtOptions: {
     policies: [
@@ -10,7 +10,7 @@ module.exports = {
       },
     ],
     additionalSitemaps: [
-      'https://www.classtakerservice.com/sitemap.xml',
+      'https://www.onlinecoursehelper.com/sitemap.xml',
     ],
   },
   generateIndexSitemap: false,

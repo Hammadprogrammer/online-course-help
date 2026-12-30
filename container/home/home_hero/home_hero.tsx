@@ -11,6 +11,15 @@ const badges = [
   { icon: <SchoolIcon />, value: "4592", label: "Online Tutors" },
 ];
 
+// Split the heading so its second half can be highlighted, as in the brand design.
+const splitHeading = (text: string): [string, string] => {
+  const sep = text.match(/^(.{12,}?)(:|\s[–-])\s+(.{6,})$/);
+  if (sep) return [`${sep[1]}${sep[2]}`, sep[3]];
+  const i = text.lastIndexOf(' and ');
+  if (i > 12 && text.length - i > 10) return [`${text.slice(0, i)} and`, text.slice(i + 5)];
+  return [text, ''];
+};
+
 interface HomeHeroProps {
   topText?: string;
   heading?: string;
@@ -21,13 +30,18 @@ interface HomeHeroProps {
 const HomeHero: React.FC<HomeHeroProps> = ({
   topText = "Study Less Score More",
   heading = "Do My Exam For Me Service To Boost Score",
-  subText = "Class Taker Service offers a smart way to learn with online support and guidance. We concentrate on helping you learn more, faster, and easier. No overthinking, just confidence. We're behind you all the way.",
+  subText = "Online Course Helper offers a smart way to learn with online support and guidance. We concentrate on helping you learn more, faster, and easier. No overthinking, just confidence. We're behind you all the way.",
   bullets = ["Smart Study Methods", "Expert Guidance", "Stress-Free Learning", "Proven Success"],
 }) => (
   <section className={styles.hero}>
     <div className={styles.inner}>
       {topText && <span className={styles.topText}>{topText}</span>}
-      <h1 className={styles.heading}>{heading}</h1>
+      <h1 className={styles.heading}>
+        {(() => {
+          const [first, second] = splitHeading(heading);
+          return second ? <>{first} <span className={styles.highlight}>{second}</span></> : first;
+        })()}
+      </h1>
       <p className={styles.subText}>{subText}</p>
 
       {bullets.length > 0 && (

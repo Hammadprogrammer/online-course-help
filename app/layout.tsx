@@ -8,7 +8,7 @@ import ScrollReveal from "@/share-component/scroll_reveal/scroll_reveal";
 import WhatsAppButton from "@/share-component/whatsapp_button/whatsapp_button";
 import { services, subjects } from "@/container/pages/pages_data";
 
-const GTM_ID = "GTM-KDZXMKZL";
+const GTM_ID = "GTM-TC6ZLFD9";
 const TAWK_SRC = "https://embed.tawk.to/6b1b71bea176bc43c45cf2aa/1k9hj8k3b";
 const navServices = services.map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
 const navSubjects = subjects.map((s) => ({ name: s.navName, url: `/${s.slug}/` }));
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   // Client ka Google Search Console verification code
   verification: {
-    google: "tb5vCaaA-1QZa5waVrYw6cfZxxr6DFcmBxG1pAXtx0c",
+    google: "kZ8Lgj4nAz9cd6bgoxMELlYxMOAT8lyl6lXjvqVQdvY",
   },
   alternates: {
     canonical: "/",

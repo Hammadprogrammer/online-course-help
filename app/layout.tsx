@@ -5,11 +5,9 @@ import "./globals.css";
 import Navbar from "@/share-component/navbar/navbar";
 import Footer from "@/share-component/footer/footer";
 import ScrollReveal from "@/share-component/scroll_reveal/scroll_reveal";
-import WhatsAppButton from "@/share-component/whatsapp_button/whatsapp_button";
 import { services, subjects } from "@/container/pages/pages_data";
 
 const GTM_ID = "GTM-TC6ZLFD9";
-const TAWK_SRC = "https://embed.tawk.to/6b1b71bea176bc43c45cf2aa/1k9hj8k3b";
 const navServices = services.map((c) => ({ name: c.navName, url: `/${c.slug}/` }));
 const navSubjects = subjects.map((s) => ({ name: s.navName, url: `/${s.slug}/` }));
 
@@ -87,7 +85,6 @@ export default function RootLayout({
         <Navbar services={navServices} subjects={navSubjects} />
         {children}
         <Footer />
-        <WhatsAppButton />
         <ScrollReveal />
         <Script
           id="gtm-src"
@@ -98,17 +95,6 @@ export default function RootLayout({
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());`}
-        </Script>
-        <Script id="tawk-to" strategy="lazyOnload">
-          {`var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='${TAWK_SRC}';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();`}
         </Script>
       </body>
     </html>

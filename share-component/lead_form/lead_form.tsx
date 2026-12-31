@@ -23,7 +23,7 @@ const LeadForm: React.FC<LeadFormProps> = ({ variant = 'stacked', buttonText = '
     e.preventDefault();
     setLoading(true);
     try {
-      const response = await fetch('https://contact-a-pi-one.vercel.app/api/classtakerservice-contact', {
+      const response = await fetch('https://contact-a-pi-one.vercel.app/api/onlinecoursehelper-contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),

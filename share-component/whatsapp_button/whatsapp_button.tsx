@@ -1,7 +1,9 @@
 import React from 'react';
 import styles from './whatsapp_button.module.scss';
 
-export const WHATSAPP_NUMBER = "12029886586";
+export const WHATSAPP_NUMBER = "12027035046";
+export const CONTACT_PHONE = `+${WHATSAPP_NUMBER}`;
+export const CONTACT_PHONE_DISPLAY = "+1 202 703 5046";
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi, I need help with my online class/exam.")}`;
 
 const WhatsAppButton = () => (

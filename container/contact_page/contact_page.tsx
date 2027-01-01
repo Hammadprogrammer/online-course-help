@@ -10,11 +10,12 @@ import InfoOutlinedIcon from '@mui/icons-material/InfoOutlined';
 import SchoolOutlinedIcon from '@mui/icons-material/SchoolOutlined';
 import VerifiedOutlinedIcon from '@mui/icons-material/VerifiedOutlined';
 import LeadForm from '@/share-component/lead_form/lead_form';
+import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY } from '@/share-component/whatsapp_button/whatsapp_button';
 import styles from './contact_page.module.scss';
 
 const contactInfo = [
   { icon: <EmailOutlinedIcon />, label: 'Email', value: 'info@onlinecoursehelper.com', href: 'mailto:info@onlinecoursehelper.com' },
-  { icon: <PhoneInTalkOutlinedIcon />, label: 'Phone', value: '+1 212 347 6533', href: 'tel:+12123476533' },
+  { icon: <PhoneInTalkOutlinedIcon />, label: 'Phone', value: CONTACT_PHONE_DISPLAY, href: `tel:${CONTACT_PHONE}` },
   { icon: <LocationOnOutlinedIcon />, label: 'Location', value: '55 Main Street, 2nd Block, New York' },
   { icon: <AccessTimeIcon />, label: 'Availability', value: '24/7 Support' },
 ];

@@ -4,6 +4,7 @@ import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import LocalPhoneIcon from '@mui/icons-material/LocalPhone';
 import EmailIcon from '@mui/icons-material/Email';
 import LeadForm from '@/share-component/lead_form/lead_form';
+import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY } from '@/share-component/whatsapp_button/whatsapp_button';
 import { services, subjects } from '@/container/pages/pages_data';
 import styles from './page_sidebar.module.scss';
 
@@ -38,7 +39,7 @@ const contactBox = (
   <div className={styles.sideBox}>
     <h3 className={styles.sideTitle}>Contact Us</h3>
     <div className={styles.sideBody}>
-      <a href="tel:+12123476533" className={styles.contactLink}><LocalPhoneIcon /> +1 212 347 6533</a>
+      <a href={`tel:${CONTACT_PHONE}`} className={styles.contactLink}><LocalPhoneIcon /> {CONTACT_PHONE_DISPLAY}</a>
       <a href="mailto:info@onlinecoursehelper.com" className={styles.contactLink}><EmailIcon /> info@onlinecoursehelper.com</a>
     </div>
   </div>

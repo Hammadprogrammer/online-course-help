@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import SchoolIcon from '@mui/icons-material/School';
+import { CONTACT_PHONE } from '@/share-component/whatsapp_button/whatsapp_button';
 import styles from './home_cta.module.scss';
 
 const HomeCta = () => (
@@ -13,7 +14,7 @@ const HomeCta = () => (
       </p>
       <div className={styles.buttons}>
         <Link href="/contact/" prefetch={false} className={styles.primary}>Order Now</Link>
-        <a href="tel:+12123476533" className={styles.secondary}>Call Us</a>
+        <a href={`tel:${CONTACT_PHONE}`} className={styles.secondary}>Call Us</a>
       </div>
     </div>
   </section>

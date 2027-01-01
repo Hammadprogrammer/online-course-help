@@ -5,6 +5,7 @@ import "./globals.css";
 import Navbar from "@/share-component/navbar/navbar";
 import Footer from "@/share-component/footer/footer";
 import ScrollReveal from "@/share-component/scroll_reveal/scroll_reveal";
+import WhatsAppButton, { CONTACT_PHONE } from "@/share-component/whatsapp_button/whatsapp_button";
 import { services, subjects } from "@/container/pages/pages_data";
 
 const GTM_ID = "GTM-TC6ZLFD9";
@@ -20,7 +21,7 @@ const organizationSchema = {
   logo: "https://www.onlinecoursehelper.com/logo-mark.svg",
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: "+12029886586",
+    telephone: CONTACT_PHONE,
     contactType: "customer service",
     areaServed: "US",
     availableLanguage: "en",
@@ -55,10 +56,10 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   robots: {
-    index: true,
+    index: false,
     follow: true,
     googleBot: {
-      index: true,
+      index: false,
       follow: true,
     },
   }
@@ -86,6 +87,7 @@ export default function RootLayout({
         {children}
         <Footer />
         <ScrollReveal />
+        <WhatsAppButton />
         <Script
           id="gtm-src"
           src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
